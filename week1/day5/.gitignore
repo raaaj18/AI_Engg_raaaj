@@ -9,5 +9,7 @@ wheels/
 # Virtual environments
 .venv
 
-QDRANT_URL=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIiwic3ViamVjdCI6ImFwaS1rZXk6YzQxMjZjZjktMDcwNS00OTEzLThmMjEtMjdlNzJlMjVmZTRlIn0.ilg-XVFTnctO2dgJMGSVXo0u48sv3yWRNjVo_l1yoxU
-QDRANT_API_KEY=https://b93b55d6-9d87-47fe-868b-b85ccee27321.sa-east-1-0.aws.cloud.qdrant.io
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
