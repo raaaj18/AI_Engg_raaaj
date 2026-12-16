@@ -1,9 +1,9 @@
 import os
 from pathlib import Path
 from time import sleep
+import re
 from dotenv import load_dotenv
 from groq import Groq
-import re
 
 load_dotenv()
 my_api_key = os.getenv("GROQ_API_KEY")
